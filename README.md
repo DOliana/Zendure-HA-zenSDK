@@ -16,6 +16,8 @@ Based on the zenSDK RESTful API for Home Assistant. This package connects locall
 
 Several integration add-ons are also available, including support for multiple inverters and older models such as the SolarFlow Hyper 2000. See [Integration add-ons](#-optional-integration-add-ons) for a complete overview.
 
+An alternative MQTT battery read backend is under investigation; see the [MQTT investigation](docs/mqtt-investigation.md). It is not implemented yet.
+
 Do you find this project useful and want to support further development?  
 Buy me a coffee ☕️ and follow this GitHub repository ⭐⭐⭐.
 

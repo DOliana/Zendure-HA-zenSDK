@@ -13,6 +13,8 @@ Gebaseerd op de zenSDK RESTful API voor Home Assistant. Deze package maakt lokaa
 
 Voor deze integratie zijn diverse uitbreidingen beschikbaar, waaronder ondersteuning voor meerdere omvormers en oudere modellen zoals de SolarFlow Hyper 2000. Zie [Integratie add-ons](#-optioneel-integratie-add-ons) voor een volledig overzicht.
 
+Een alternatief om batterijgegevens via MQTT uit te lezen wordt onderzocht; zie het [MQTT-onderzoek](docs/mqtt-investigation.md) (Engelstalig). Dit is nog niet geïmplementeerd.
+
 Vind je dit project nuttig en wil je verdere ontwikkeling supporten? <br>
 Trakteer mij op een kopje koffie ☕️ en volg deze GitHub repository ⭐⭐⭐.
 
